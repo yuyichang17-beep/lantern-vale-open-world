@@ -1,0 +1,1 @@
+{"description":"Lantern Vale — a complete open-world browser game: explore a valley on foot or by car, follow five story quests from village to lighthouse.","license":"MIT","name":"lantern-vale-open-world","private":true,"scripts":{"hand-in":"node main.ts"},"type":"module","version":"1.0.0"}
